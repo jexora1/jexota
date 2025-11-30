@@ -1,0 +1,8 @@
+{
+  "name": "رأيي - Rayi",
+  "description": "A social platform for students to connect via school-specific hashtags, share posts, and follow trends.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
